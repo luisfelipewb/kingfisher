@@ -11,3 +11,4 @@ points:
   - {name: island_center, latitude: 49.1038421, longitude: 6.2174103}   # centre of the island
   - {name: lake_north,    latitude: 49.1056000, longitude: 6.2178000}   # northern tip
   - {name: lake_south,    latitude: 49.1014718, longitude: 6.2175713}   # southern tip
+  - {name: test_center,   latitude: 49.10424218600776, longitude: 6.2167628294074255} # centre of the test area (radius up to 20 m)
